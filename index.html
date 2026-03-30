@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-animation">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Personal<span></span></div>
+            <nav>
+                <ul>
+                    <li><a href="#family">Family</a></li>
+                    <li><a href="#friends">Friends</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="family" class="container">
+            <h2 class="section-title reveal">The Family Circle</h2>
+            <div class="gallery-grid-3">
+                <div class="photo-card reveal"><img src="image\photo_6192834793905523851_y.jpg" alt="Family"><div class="overlay"><h4>HOME</h4></div></div>
+                <div class="photo-card reveal"><img src="image\434362209_978216410404672_8408018704033523116_n.jpg" alt="Family"><div class="overlay"><h4>DEEP ROOTS</h4></div></div>
+                <div class="photo-card reveal"><img src="image\photo_6192834793905523809_y.jpg" alt="Family"><div class="overlay"><h4>ENDLESS SUPPORT</h4></div></div>
+            </div>
+        </section>
+
+        <section id="friends" class="container">
+            <h2 class="section-title reveal">Life With Friends</h2>
+            <div class="Photo-card landscape-hero">
+                <div class="photo-card reveal"><img src="image\609031834_2066947834155526_8025989398536007102_n.jpg" alt="Friend ">
+                    <div class="overlay"><h4>Adventures</h4></div></div>
+            </div class="overlay">
+            <div class="gallery-grid-centered">
+                <div class="photo-card reveal"><img src="image\79ddc9ec-260e-4890-bf82-afa4d82a846c.jpg" alt="Friend "><div class="overlay"><h4>Good Times</h4></div></div>
+                <div class="photo-card reveal"><img src="image/photo_6201822880555797552_y.jpg" alt="Friend "><div class="overlay"><h4>Solid Bond</h4></div></div>
+            </div>
+        </section>
+
+        <section id="resume" class="container">
+            <div class="resume-wrapper reveal">
+                <div class="id-photo">
+                    <img src="image\2x2.png" alt="Profile">
+                    <span>2x2 Photo</span>
+                </div>
+
+                <div class="resume-content">
+                    <header class="resume-top">
+                        <h1 class="name-title">FATAQ H. SAMAMA</h1>
+                        <p class="subtitle"></p>
+                        <div class="contact-strip">
+                            📍 Quezon City &nbsp;|&nbsp; 📞 +63 907 102 0524 &nbsp;|&nbsp; ✉️ samamafataqhassan@gmail.com.com
+                        </div>
+                    </header>
+
+                    <div class="resume-grid">
+                        <div class="resume-left">
+                            <section class="res-block">
+                                <h3>OBJECTIVES:</h3>
+                                <p>Providing customers with excellent service and working in a team environment with strong company culture and safety policies would enable to be a strong asset to any team.</p>
+                            </section>
+                            <section class="res-block">
+
+                                <h3>EDUCATIONAL BACKGROUND:</h3>
+                                <div class="edu-item">
+                                    <h4 style="color:#599de1;"></h4>
+                                    <p>The University of Manila     | 2026 - 2027</p>
+                                    <p>San Francisco High School    | 2022 - 2023</p>
+                                    <p>Kimpo Elementary School      | 2016 - 2017</p>
+                                </div>
+                            </section>
+                            <section class="res-block">
+                                <h3>Skills</h3>
+                                <div class="skills">
+                                </div>
+                            </section>
+                                <h3>POSITION DESIRED:</h3>
+                                <div class="exp-item">
+                                    <h4 style="color:#444;"></h4>
+                                    <p><em></em></p>
+                                    <ul>
+                                        <li>Fast Learner and willing to learn or to be train for any new task. </li>
+                                        <li>Establish flexibility and willingness to take any task given. .</li>
+                                        <li>Demonstrate understanding, friendship, adaptability, and politeness in new on-going group settings.</li>
+                                        <li>Ability to plan and carry out project work,  </li>
+                                        <li>Self-motivated, self-starter, Exhibit strong sense of responsibility, can able to deal with any type of people.  </li>
+                                    </ul>
+                                </div>
+                                <div class="exp-item" style="margin-top: 20px;">
+                                    <h4 style="color:#444;">PERSONAL INFORMATION:</h4>
+                                    <p><em></em></p>
+                                    <ul>
+                                        <li>Date of Birth 	: 	February 27, 2005</li>
+                                        <li>Place of Birth	: 	Quezon City</li>
+                                        <li>Age 		    : 	21 yrs. old </li>
+                                        <li>Status 	    	: 	Single </li>
+                                        <li>Height      	: 	5’5” </li>
+                                        <li>Weight         	:	65kilos</li>
+                                        <li>Citizenship	    : 	Filipino </li>
+                                        <li>Religion	    : 	Islam</li>
+                                        <li>Sex		          :	Male</li>
+                                      </ul>   
+                                      </div>
+                                      <div class="resume-grid">
+                                    <div class="res-left">
+                                  <div class="res-box">
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Thank You.</p>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
